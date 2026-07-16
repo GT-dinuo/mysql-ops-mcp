@@ -1,0 +1,56 @@
+{
+  "name": "mysql-ops-mcp",
+  "version": "1.0.0",
+  "description": "MySQL database MCP server: list databases/tables, inspect schema, run queries and CRUD with approval-gated delete/drop. Works with Claude Code, Cursor and other MCP clients.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mysql-ops-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "env.example",
+    "test-connection.js",
+    "server.json",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test-connection": "node test-connection.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "mysql",
+    "database",
+    "sql",
+    "claude",
+    "cursor",
+    "ai-agent"
+  ],
+  "author": "GT-dinuo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GT-dinuo/mysql-ops-mcp.git"
+  },
+  "homepage": "https://github.com/GT-dinuo/mysql-ops-mcp#readme",
+  "bugs": "https://github.com/GT-dinuo/mysql-ops-mcp/issues",
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.GT-dinuo/mysql-ops-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "mysql2": "^3.11.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}

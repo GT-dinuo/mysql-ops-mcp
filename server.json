@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.GT-dinuo/mysql-ops-mcp",
+  "description": "MySQL MCP server: browse schema, query, CRUD. Delete/drop gated by user approval.",
+  "version": "1.0.0",
+  "title": "MySQL Ops MCP",
+  "websiteUrl": "https://github.com/GT-dinuo/mysql-ops-mcp",
+  "repository": {
+    "url": "https://github.com/GT-dinuo/mysql-ops-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mysql-ops-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DB_HOST",
+          "description": "MySQL host, default localhost",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "DB_PORT",
+          "description": "MySQL port, default 3306",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "DB_USER",
+          "description": "MySQL user, default root",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "DB_PASSWORD",
+          "description": "MySQL password",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "DB_DATABASE",
+          "description": "Default database; can also be passed per tool call",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
